@@ -51,8 +51,6 @@ In Windsurf:
 
 - `convex` - Top-level entry point for Convex work. Recommends installing Convex
   AI files, then routes to a more specific Convex skill.
-- `convex-quickstart` - Start a new Convex project or add Convex to an existing
-  app.
 - `convex-setup-auth` - Set up authentication for a Convex app.
 - `convex-create-component` - Build a reusable Convex component with clear
   boundaries.
