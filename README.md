@@ -49,8 +49,8 @@ In Windsurf:
 
 ## Available Skills
 
-- `convex` - Top-level entry point for Convex work. Recommends installing Convex
-  AI files, then routes to a more specific Convex skill.
+- `convex` - Top-level entry point for Convex work. Points to the docs bundled
+  with `convex` and routes to a more specific skill.
 - `convex-setup-auth` - Set up authentication for a Convex app.
 - `convex-create-component` - Build a reusable Convex component with clear
   boundaries.
